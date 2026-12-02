@@ -29,7 +29,7 @@ My interests include workflow automation, data analysis and reporting, web appli
 
 ## Leadership & Community
 
-I serve as **President of the RSVU Robotics Society**, where I've been involved in student-led technology activities, workshops, and robotics initiatives. Working with a team has strengthened my interest in collaborative problem-solving and hands-on learning.
+I serve as **President of the Robotics Society of Varendra University (RSVU)**, where I've been involved in student-led technology activities, workshops, and robotics initiatives. Working with a team has strengthened my interest in collaborative problem-solving and hands-on learning.
 
 ## Connect With Me
 
