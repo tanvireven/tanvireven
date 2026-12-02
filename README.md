@@ -34,7 +34,7 @@ I serve as **President of the RSVU Robotics Society**, where I've been involved 
 ## Connect With Me
 
 - **LinkedIn:** [linkedin.com/in/tanvireven](https://www.linkedin.com/in/tanvireven/)
-- **Website:** [tanvir.blogspot.com](https://tanvir.blogspot.com/)
+- **Website:** [tanvireven.vercel.app](https://tanvireven.vercel.app/)
 - **TNVCore:** [tnvcore.com](https://tnvcore.com/)
 - **GitHub:** [@tanvireven](https://github.com/tanvireven)
 
