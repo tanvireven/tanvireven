@@ -12,12 +12,6 @@ My interests include workflow automation, data analysis and reporting, web appli
 - **Data and workflow automation** — developing reports, dashboards, and tools that make repetitive work easier.
 - **Applied AI and computer vision** — exploring practical applications through projects and experimentation.
 
-## Selected Projects
-
-- [Certificate Generator](https://github.com/tanvireven/certificate-generator) — a Python project for generating certificates.
-- [Blood Donor Management System](https://github.com/tanvireven/Blood-Donor-Management-System) — a project concept for organizing donor information and records.
-- **YOLO-Based Traffic Monitoring** — an academic computer-vision project using YOLOv8 and the KITTI dataset.
-- **Smart Sanitary Napkin Vending Machine** — an IoT prototype integrating Arduino, ESP32, Firebase, and sensor-based stock monitoring.
 
 ## Tools & Technologies
 
