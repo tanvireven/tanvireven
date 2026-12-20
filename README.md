@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172033,50:4F46E5,100:0D9488&height=190&section=header&text=Tanvir%20Hossain&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=CSE%20Graduate%20%E2%80%A2%20Full-Stack%20Web%20Developer%20%E2%80%A2%20Automation%20%26%20IoT&descAlignY=60&descSize=16" width="100%" alt="Tanvir Hossain Banner" />
+<img src="./banner.svg" width="100%" alt="Tanvir Hossain Banner" />
 
 <br />
 
