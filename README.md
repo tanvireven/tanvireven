@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/tanvireven/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://tnvcore.com/">
+  <a href="https://tnvcore.vercel.com/">
     <img src="https://img.shields.io/badge/TNVCore-4F46E5?style=for-the-badge&logo=googlechrome&logoColor=white" alt="TNVCore" />
   </a>
   <a href="mailto:mdtanvir.engr@gmail.com">
