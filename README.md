@@ -77,4 +77,15 @@ B.Sc. in **Computer Science & Engineering** from **Varendra University, Banglade
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=tanvireven&show_icons=true&bg_color=172033&title_color=818CF8&icon_color=14B8A6&text_color=E2E8F0&border_color=334155&hide_border=false" height="165" alt="Tanvir Hossain GitHub Stats" />
-  <img src="<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanvireven&layout=compact&bg_color=172033&title_color=818CF8&text_color=E2E8F0&border_color=334155&hide_border=false" height="165" alt="Top Languages" />
+</div>
+
+---
+
+<div align="center">
+
+**Let's connect:** [Portfolio](https://tanvireven.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/tanvireven/) · [TNVCore](https://tnvcore.com/) · [mdtanvir.engr@gmail.com](mailto:mdtanvir.engr@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:172033,50:4F46E5,100:0D9488&height=90&section=footer" width="100%" alt="Footer Wave" />
+
+</div>
